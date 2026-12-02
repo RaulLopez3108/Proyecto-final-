@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Datasets descargados de Kaggle (pero NO datos/descargar.py)
+datos/*.csv
+datos/*.zip
+datos/*.parquet
+datos/*.json
+datos/raw/
+models/
+submissions/
+
+# Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
