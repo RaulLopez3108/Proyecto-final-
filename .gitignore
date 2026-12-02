@@ -10,6 +10,9 @@ datos/*.json
 datos/raw/
 models/
 submissions/
+datos/test/
+datos/train/
+datos/*.pptx
 
 # Python y Jupyter
 __pycache__/
