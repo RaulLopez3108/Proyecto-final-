@@ -18,3 +18,7 @@ datos/*.pptx
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+
+# Archivos de envío generados
+submission.csv
+**/submission.csv

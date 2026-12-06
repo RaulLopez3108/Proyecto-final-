@@ -1,0 +1,2 @@
+experimento,modelo,validacion,rmse,notas
+exp_001_ffill,ffill(TVT_input),todos_train_nulos_TVT_input (773 pozos),15.909853,Baseline inicial sin ML; propaga ultimo TVT_input conocido
