@@ -1,2 +1,4 @@
-experimento,modelo,validacion,rmse,notas
-exp_001_ffill,ffill(TVT_input),todos_train_nulos_TVT_input (773 pozos),15.909853,Baseline inicial sin ML; propaga ultimo TVT_input conocido
+exp_id,modelo,target,validacion,n_features,oof_rmse,cv_mean,cv_std,fold0_rmse,fold1_rmse,fold2_rmse,fold3_rmse,fold4_rmse,notas,timestamp
+exp_001,ffill_bfill_baseline,TVT,5-GroupKFold(wells_folds_5gkf.csv),0,13.7147,13.7004,0.76,12.9675,13.1443,13.4259,13.8723,15.0921,Baseline inicial sin features ni entrenamiento,
+exp_002,HistGradientBoostingRegressor,TVT - last_tvt_input,5-GroupKFold(wells_folds_5gkf.csv),34,13.4758,13.464,0.6986,12.8111,12.8648,13.3578,13.5427,14.7436,max_iter=150 lr=0.06 max_depth=8 min_samples_leaf=100; features causales + roll25 + stats typewell,
+exp_003,HistGradientBoostingRegressor,TVT - last_tvt_input,,49,13.1599,13.1516,0.5886,12.3541,12.6121,13.5212,13.3183,13.9521,"49 feats v2: match TVT por GR en typewell, resumen Geology/cuantiles, pendientes d/dMD y deltas desde last_tvt_input",2026-12-06T13:51:55
