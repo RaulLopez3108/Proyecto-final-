@@ -49,7 +49,8 @@
 * **Modelo:** Ensamble de 5 modelos `HistGradientBoostingRegressor` (uno por *fold* de `5-GroupKFold`, promediando predicciones en inferencia) entrenados para predecir `target_diff = TVT - last_tvt_input` sobre **41 features** válidas para `test` (y reconstruyendo `TVT` sumando `last_tvt_input`).
 * **Hiperparámetros:** `max_iter=350`, `learning_rate=0.03`, `max_depth=12`, `min_samples_leaf=400`, `l2_regularization=1.0` (con `random_state=42 + fold`).
 * **Cómo se eligió:** A partir de las *features* válidas para `test` (`exp_003`), se depuró el conjunto a 41 variables y se ajustó la configuración del `HistGradientBoostingRegressor` en `exp_005`, obteniendo el mejor OOF RMSE (`13.1412`) en validación por pozos sin depender de columnas faltantes en `test` y superando la ampliación posterior de `exp_006` (`13.2749`).
-* **Tiempo de entrenamiento:** `[completar: anotar el tiempo real que tardaron los 5 folds de exp_005c en tu equipo o en el notebook de Kaggle]`.
+* **Tiempo de entrenamiento:** 13 minutos.
+<img width="1456" height="397" alt="image" src="https://github.com/user-attachments/assets/7cbf01e2-712e-472f-8811-cda7f16ef2c3" />
 
 ---
 
